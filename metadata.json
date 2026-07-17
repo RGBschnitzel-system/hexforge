@@ -1,0 +1,6 @@
+{
+  "name": "HexForge",
+  "description": "Erschaffe epische Fantasy- und RPG-Weltkarten mit einem interaktiven Hex-Grid-Editor und KI-gestützter Generierung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
